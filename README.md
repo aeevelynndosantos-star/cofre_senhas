@@ -2,9 +2,9 @@
 
 **Acesse o site:** [https://aeevelynndosantos-star.github.io/cofre_senhas/](https://aeevelynndosantos-star.github.io/cofre_senhas/)
 
-Um cofre de senhas com visual retrô, feito só com **HTML, CSS e JavaScript puro** (sem frameworks e sem build). Tem tela de entrada com contas, temas de cores, player de música, animações de gatinho e uma interface em "moldura" de janela pixelada.
+Um cofre de senhas com visual retrô, feito só com **HTML, CSS e JavaScript puro** (sem frameworks e sem build). nada está sincronizado ainda, tudo fica salvo localmente em apenas um dispositivo. 
 
-> Projeto de estudo/diversão. Antes de guardar senhas importantes, revise a parte de criptografia (`js/crypto.js`) e entenda como e onde os dados são armazenados.
+> Projeto de estudo. 
 
 ---
 
@@ -49,29 +49,29 @@ Depois acesse `http://localhost:8000`.
 
 ```
 .
-├── index.html          # Página única; carrega estilos e scripts
+├── index.html          
 ├── css/
-│   ├── temas.css       # Paletas de cores (temas)
-│   ├── base.css        # Moldura e layout geral
-│   ├── componentes.css # Botões, campos, etc.
-│   ├── player.css      # Player de música
-│   └── gatos.css       # Efeitos de animação
+│   ├── temas.css       
+│   ├── base.css        
+│   ├── componentes.css
+│   ├── player.css     
+│   └── gatos.css       
 ├── js/
-│   ├── imagens.js      # Imagens usadas no site
-│   ├── utils.js        # Funções utilitárias
-│   ├── pixel.js        # Elementos/estilo pixelado
-│   ├── crypto.js       # Criptografia
-│   ├── vault.js        # Lógica do cofre
-│   ├── contas.js       # Contas de usuário
-│   ├── tema.js         # Troca de tema
-│   ├── efeitos.js      # Efeitos visuais
-│   ├── player.js       # Player de música
-│   ├── ui-entrada.js   # Interface da tela de entrada
-│   ├── ui-cofre.js     # Interface do cofre
-│   ├── gatos.js        # Animação dos gatinhos
-│   └── main.js         # Ponto de entrada (inicia o app)
-├── img/                # Imagens
-├── musicas/            # Faixas do player
+│   ├── imagens.js      
+│   ├── utils.js       
+│   ├── pixel.js        
+│   ├── crypto.js      
+│   ├── vault.js        
+│   ├── contas.js       
+│   ├── tema.js        
+│   ├── efeitos.js      
+│   ├── player.js       
+│   ├── ui-entrada.js   
+│   ├── ui-cofre.js     
+│   ├── gatos.js       
+│   └── main.js         
+├── img/                
+├── musicas/           
 └── .git/
 ```
 
