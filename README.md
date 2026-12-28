@@ -105,8 +105,3 @@ Os estilos seguem a mesma lógica: temas → base → componentes → player →
 - Os dados ficam no seu navegador/dispositivo, a menos que você configure um servidor. Limpar os dados do navegador pode apagar o cofre, então mantenha um backup (exportação).
 - Não use este projeto como substituto de um gerenciador de senhas profissional sem uma revisão de segurança.
 
----
-
-## Licença
-
-Defina aqui a licença do projeto (por exemplo, MIT).
